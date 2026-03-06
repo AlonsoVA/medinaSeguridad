@@ -1,0 +1,21 @@
+{
+  "name": "hash-security-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicación educativa para demostrar hashing, integridad, firmas simuladas y gestión de contraseñas.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "crypto-js": "^4.2.0",
+    "next": "^15.2.0",
+    "pbkdf2": "^3.1.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
+
